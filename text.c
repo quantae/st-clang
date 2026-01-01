@@ -1,0 +1,17 @@
+/**
+ * @file text.c
+ * @author your name (you@domain.com)
+ * @brief
+ * @version 0.1
+ * @date 2025-12-29
+ *
+ * @copyright Copyright (c) 2025
+ *
+ * FUNCTIONS
+ *
+ * Data type promotions *
+ *
+ *
+ *
+ *
+ */
